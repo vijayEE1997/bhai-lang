@@ -11,8 +11,8 @@
     "bin"
   ],
   "scripts": {
-    "dev": "node --loader ts-node/esm",
-    "build": "tsup src/* --dts --outDir bin"
+    "dev": "node init && node --loader ts-node/esm",
+    "build": "node init && tsup src/* --dts --outDir bin"
   },
   "repository": {
     "type": "git",
