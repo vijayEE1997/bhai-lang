@@ -7,8 +7,8 @@
   "main": "dist/index.js",
   "module": "dist/module.js",
   "scripts": {
-    "dev": "ts-node src/index.ts",
-    "build": "tsup src/* --dts",
+    "dev": "node init && ts-node src/index.ts",
+    "build": "node init && tsup src/* --dts",
     "test": "jest --coverage"
   },
   "repository": {
