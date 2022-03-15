@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "TAILWIND_MODE=watch next dev",
-    "build": "next build && next export",
-    "start": "next start",
+    "dev": "node init && TAILWIND_MODE=watch next dev",
+    "build": "node init && next build && next export",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
